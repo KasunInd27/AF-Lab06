@@ -1,0 +1,45 @@
+# ================= NODE MODULES =================
+node_modules/
+
+# ================= ENV FILES =================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ================= LOG FILES =================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ================= OS FILES =================
+.DS_Store
+Thumbs.db
+
+# ================= EDITOR FILES =================
+.vscode/
+.idea/
+*.swp
+
+# ================= BUILD / DIST =================
+dist/
+build/
+
+# ================= UPLOADS (IMPORTANT 🔥) =================
+uploads/
+# (optional: if you want to keep folder, remove this and add uploads/.gitkeep)
+
+# ================= TEMP FILES =================
+tmp/
+temp/
+
+# ================= CACHE =================
+.cache/
+
+# ================= PACKAGE LOCK (optional) =================
+# Uncomment if needed
+# package-lock.json
+# yarn.lock
